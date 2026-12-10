@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>eLECTRA Lab Guide</title>
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+<p id="announce" class="sr-only" aria-live="polite"></p>
+<div class="split">
+
+  <!-- ============ left: the documentation ============ -->
+  <aside class="guide-pane" id="guide-pane">
+    <header class="guide-head">
+      <div>
+        <div class="brand">eLECTRA <span>lab guide</span></div>
+      </div>
+      <div class="head-actions">
+        <button class="update-btn" id="update-docs" type="button">Update documents</button>
+        <div class="progress" id="progress" role="status" aria-label="Steps completed"></div>
+      </div>
+    </header>
+    <nav class="lesson-nav" id="lesson-nav" aria-label="Lessons"></nav>
+    <article class="lesson-body" id="lesson" aria-label="Lesson"></article>
+    <footer class="lesson-foot">
+      <button class="btn btn-ghost" id="prev">← Previous</button>
+      <span class="lesson-count" id="lesson-count"></span>
+      <button class="btn" id="next">Next →</button>
+    </footer>
+  </aside>
+
+  <div class="divider" id="divider" role="separator" aria-orientation="vertical"
+       tabindex="0" aria-label="Resize the guide pane"
+       aria-valuemin="22" aria-valuemax="72" aria-valuenow="30"></div>
+
+  <!-- ============ right: the lab application ============ -->
+  <section class="lab-pane">
+    <iframe id="vm-frame" title="eLECTRA application"></iframe>
+  </section>
+</div>
+
+<script src="lessons.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>
