@@ -9,7 +9,7 @@ window.LESSONS = [
     intro: [
       "Pentesting does not start at the login form. Websites leak: files the developers forgot, pages that list their own contents, footers that name the software. Reading all of that is quiet, legal, and often enough to get in.",
       "One file does most of the work here: robots.txt. It sits at the root of almost every website. Its job is to tell search engines which pages not to list, with entries like 'Disallow: /admin'. Read that line like an attacker: if the site asks crawlers to stay out of /admin, what is in there? Every Disallow line points at something the site does not want found.",
-      "All four steps happen in the Browser window on the right. Its address bar reads localhost:80, which is the lab application inside the lab machine. Replace the path after the 80 with the one in each step and press Enter.",
+      "All four steps happen in the Browser window on the right. Its address bar reads localhost, which is the lab application inside the lab machine. Replace the path after the 80 with the one in each step and press Enter. For examle, in the first step, you would type: http://localhost/robots.txt",
     ],
     steps: [
       {
